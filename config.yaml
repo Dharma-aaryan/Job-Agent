@@ -1,0 +1,240 @@
+# Configuration for the job-application agent.
+# Edit this file to control what jobs the agent looks for and how it applies.
+
+profile:
+  # ── Identity ──────────────────────────────────────────────────────────────
+  email: "aaryandharmadhikari1@gmail.com"
+  name: "Aaryan Dharmadhikari"
+  first_name: "Aaryan"
+  last_name: "Dharmadhikari"
+  preferred_name: "Aaryan"
+  pronouns: "he/him"
+  phone: "469-668-9774"
+  phone_country_code: "+1"
+  resume_path: "./data/resume.pdf"
+
+  # ── Online presence ───────────────────────────────────────────────────────
+  linkedin: "https://www.linkedin.com/in/dharma-aaryan/"
+  github: "https://github.com/Dharma-aaryan"
+  portfolio: "https://portfolio-aaryan-dharmadhikari.netlify.app/"
+  twitter: ""
+
+  # ── Location ──────────────────────────────────────────────────────────────
+  location: "Tampa, FL" # CHECK: city you're currently in
+  city: "Tampa"
+  state: "Florida"
+  state_abbr: "FL"
+  country: "United States"
+  country_abbr: "US"
+  zip: "" # FILL IN your zip
+  willing_to_relocate: "Yes"
+  open_to_remote: "Yes"
+  open_to_hybrid: "Yes"
+  open_to_onsite: "Yes"
+
+  # ── Current job ───────────────────────────────────────────────────────────
+  current_employer: "Newgen Software Inc."
+  current_employer_client: "Centene Corporation" # the company you're contracted to
+  current_title: "Programmer"
+  years_experience: 1 # 0 = no full-time pre-Newgen
+  earliest_start_date: "2026-05-13" # CHECK: when you can start
+
+  # ── Compensation ──────────────────────────────────────────────────────────
+  desired_salary_min: 80000 # CHECK: your floor
+  desired_salary: 87000
+  desired_salary_max: 105000 # CHECK: your ceiling
+  salary_currency: "USD"
+
+  # ── Education ─────────────────────────────────────────────────────────────
+  university: "The University of Texas at Dallas"
+  degree: "Master of Science"
+  major: "Information Technology and Management"
+  graduation_year: "2025"
+  graduation_month: "May"
+  bachelors_university: "Savitribai Phule Pune University (SPPU)"
+  bachelors_degree: "Bachelor of Engineering"
+  bachelors_major: "Computer Engineering "
+  bachelors_graduation_year: "2023"
+
+  # ── Work authorization ────────────────────────────────────────────────────
+  work_authorization: "OPT/CPT, Student Visa, STEMP, H1B"
+  authorized_to_work_us: "Yes" # F-1 OPT counts as authorized
+  requires_sponsorship: "Yes" # H-1B will be needed
+  is_us_citizen: "No"
+  is_permanent_resident: "No"
+  visa_status: "F-1 OPT"
+
+  # ── Common application questions ──────────────────────────────────────────
+  how_did_you_hear: "Company Website" # default referral source
+  has_been_employee: "No" # ever worked at this company before
+  has_applied_before: "No"
+  referral_name: "" # leave blank if no referral
+  willing_to_complete_assessment: "Yes"
+  willing_to_take_drug_test: "Yes"
+  willing_to_background_check: "Yes"
+
+  # ── EEO / Voluntary self-identification ──────────────────────────────────
+  # These are voluntary in the US. "Decline" is a perfectly valid answer.
+  gender: "Male" # or "Female" / "Non-binary" / "Decline to Self-Identify"
+  race: "Decline to Self-Identify" # CHECK: your preference
+  hispanic_or_latino: "No"
+  veteran_status: "I am not a protected veteran"
+  disability_status: "No, I do not have a disability"
+  lgbtq: "Decline to Self-Identify" # asked by some companies
+  desired_titles:
+    - "Software Engineer"
+    - "Data Engineer"
+    - "Data Analyst"
+    - "Data Scientist"
+    - "Business Analyst"
+    - "BI Engineer"
+    - "Business Intelligence Engineer"
+    - "BI Development Engineer"
+    - "BI Analyst"
+    - "Frontend Deployment Engineer"
+    - "AI Analyst"
+    - "Data Analytics Engineer"
+    - "Data Analytics"
+    - "Data Analytics Specialist"
+    - "AI Engineer"
+  exclude_titles:
+    - "Senior"
+    - "Staff"
+    - "Principal"
+    - "Lead"
+    - "Director"
+    - "VP"
+    - "Manager"
+    - "Architect"
+    - "Intern"
+    - "Internship"
+    - "Co-op"
+
+filters:
+  remote_only: false
+  countries: ["United States", "Remote"]
+  min_fit_score: 0.50
+  max_yoe_required: 3
+  exclude_companies: []
+  must_include_keywords: []
+  exclude_keywords: []
+
+sources:
+  greenhouse:
+    enabled: true
+    company_tokens:
+      - airbnb
+      - stripe
+      - notion
+      - figma
+      - Sofi
+      - databricks
+      - IBM
+      - snowflake
+      - google
+      - amazon
+      - meta
+      - microsoft
+      - apple
+      - salesforce
+      - uber
+      - lyft
+      - door dash
+      - reddit
+      - twitter
+      - instacart
+      - paypal
+      - square
+      - shopify
+      - asana
+      - Goldman Sachs
+      - JPMorgan Chase
+      - capital one
+      - visa
+      - mastercard
+      - american express
+      - deloitte
+      - Accenture
+      - EY
+      - PwC
+      - kpmg
+      - mckinsey
+      - boston consulting group
+      - bain
+      - anderson consulting
+      - capgemini
+  lever:
+    enabled: true
+    company_slugs:
+      - netflix
+      - eventbrite
+  ashby:
+    enabled: true
+    company_slugs:
+      - openai
+      - anthropic
+      - linear
+  ycombinator:
+    enabled: true
+  indeed:
+    enabled: false
+    queries:
+      - "software engineer"
+      - "data engineer"
+      - "data analyst"
+      - "data scientist"
+      - "business analyst"
+      - "BI engineer"
+      - "business intelligence engineer"
+      - "BI development engineer"
+      - "BI analyst"
+      - "frontend deployment engineer"
+      - "AI analyst"
+      - "data analytics engineer"
+      - "data analytics"
+      - "data analytics specialist"
+      - "AI engineer"
+    location: "United States"
+  linkedin:
+    enabled: false
+    queries:
+      - "software engineer"
+      - "data engineer"
+      - "data analyst"
+      - "data scientist"
+      - "business analyst"
+      - "BI engineer"
+      - "business intelligence engineer"
+      - "BI development engineer"
+      - "BI analyst"
+      - "frontend deployment engineer"
+      - "AI analyst"
+      - "data analytics engineer"
+      - "data analytics"
+      - "data analytics specialist"
+      - "AI engineer"
+  custom_pages:
+    enabled: true
+    urls: []
+
+applications:
+  max_per_run: 5
+  dry_run: false
+  require_human_approval: false
+  headless: false
+  randomize_delay_seconds: [5, 30]
+
+enrichment:
+  enabled: false
+  trigger_after_n_applications: 10
+  roles_to_find:
+    - "recruiter"
+    - "talent acquisition"
+    - "hiring manager"
+    - "engineering manager"
+  verify_emails: true
+  google_sheet_tab: "Contacts"
+
+notify:
+  slack: false
+  email_summary: true
